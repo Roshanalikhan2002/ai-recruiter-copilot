@@ -1,0 +1,6 @@
+Sarah Chen
+Senior Software Engineer
+
+Experience: 7 years building React and Node.js applications.
+Skills: React, TypeScript, Node.js, Python, FastAPI, PostgreSQL, AWS, Docker, Git, CI/CD.
+Led a team of 4 engineers at NovaTech. Reduced page load times by 40%.

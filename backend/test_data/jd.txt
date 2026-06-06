@@ -1,0 +1,7 @@
+Senior Full-Stack Engineer
+
+Requirements:
+- 5+ years experience with React, TypeScript, Node.js
+- Python, FastAPI, PostgreSQL
+- AWS, Docker, CI/CD, Kubernetes
+- Strong REST API design skills
